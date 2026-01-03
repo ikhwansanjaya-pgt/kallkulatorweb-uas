@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Gauss-Jordan & Interpolasi Linear</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-calculator"></i> Kalkulator Numerik</h1>
+            <p class="subtitle">Metode Eliminasi Gauss-Jordan & Interpolasi Linear</p>
+            <div class="student-info">
+                <div class="info-item">
+                    <i class="fas fa-user"></i>
+                    <span>Nama: Ikhwan Nurbilal Sanjaya</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-id-card"></i>
+                    <span>NIM: 202410715198</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-university"></i>
+                    <span>Universitas: Bhayangkara Jakarta Raya</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="calculators-container">
+            <!-- Kalkulator Gauss-Jordan -->
+            <div class="calculator">
+                <div class="calculator-header">
+                    <i class="fas fa-th"></i>
+                    <h2 class="calculator-title">Eliminasi Gauss-Jordan</h2>
+                </div>
+                
+                <div class="input-section">
+                    <h3>Matriks Input (Sistem Persamaan Linear)</h3>
+                    <p class="instructions">Masukkan koefisien matriks dan konstanta untuk sistem persamaan linear.</p>
+                    
+                    <div class="dimension-controls">
+                        <button id="increase-size"><i class="fas fa-plus"></i> Tambah Variabel</button>
+                        <button id="decrease-size"><i class="fas fa-minus"></i> Kurangi Variabel</button>
+                    </div>
+                    
+                    <div id="matrix-input-container">
+                        <!-- Matrix inputs will be generated here -->
+                    </div>
+                    
+                    <button id="calculate-gauss" class="btn-calculate"><i class="fas fa-cogs"></i> Hitung dengan Gauss-Jordan</button>
+                </div>
+                
+                <div class="result-section">
+                    <h3 class="result-title">Hasil Perhitungan</h3>
+                    <div id="gauss-result" class="result-content">
+                        <p>Hasil akan ditampilkan di sini setelah perhitungan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kalkulator Interpolasi Linear -->
+            <div class="calculator">
+                <div class="calculator-header">
+                    <i class="fas fa-chart-line"></i>
+                    <h2 class="calculator-title">Interpolasi Linear</h2>
+                </div>
+                
+                <div class="input-section">
+                    <h3>Input Titik Data</h3>
+                    <p class="instructions">Masukkan dua titik data (x1, y1) dan (x2, y2), serta nilai x yang ingin diinterpolasi.</p>
+                    
+                    <div class="points-input">
+                        <div class="matrix-row">
+                            <label>Titik 1:</label>
+                            <input type="number" id="x1" placeholder="x1" value="2">
+                            <input type="number" id="y1" placeholder="y1" value="4">
+                        </div>
+                        <div class="matrix-row">
+                            <label>Titik 2:</label>
+                            <input type="number" id="x2" placeholder="x2" value="5">
+                            <input type="number" id="y2" placeholder="y2" value="10">
+                        </div>
+                        <div class="matrix-row">
+                            <label>Nilai x:</label>
+                            <input type="number" id="x-value" placeholder="x" value="3.5" style="width: 120px;">
+                        </div>
+                    </div>
+                    
+                    <button id="calculate-interpolation" class="btn-calculate"><i class="fas fa-search"></i> Hitung Interpolasi Linear</button>
+                </div>
+                
+                <div class="result-section">
+                    <h3 class="result-title">Hasil Interpolasi</h3>
+                    <div id="interpolation-result" class="result-content">
+                        <p>Hasil interpolasi akan ditampilkan di sini setelah perhitungan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="copyright">Kalkulator Numerik &copy; <span id="current-year"></span> | Metode Gauss-Jordan & Interpolasi Linear</p>
+                    <p>Ujian Akhir Semester Menggunakan Metode Numerik | <span id="current-date"></span></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4><i class="fas fa-book"></i> Referensi</h4>
+                    <div class="references">
+                        <div class="reference-item">
+                            <i class="fas fa-robot"></i>
+                            <div>
+                                <strong>DeepSeek AI Assistant</strong>
+                                <span>Model: DeepSeek-Latest</span>
+                                <span>Developer: DeepSeek Company</span>
+                                <a href="https://www.deepseek.com" target="_blank" class="ref-link">www.deepseek.com</a>
+                            </div>
+                        </div>
+                        <div class="reference-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong>Metode Numerik</strong>
+                                <span>Chapra, S.C. & Canale, R.P.</span>
+                                <span>Numerical Methods for Engineers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4><i class="fas fa-code"></i> Teknologi</h4>
+                    <div class="tech-stack">
+                        <span class="tech-item">HTML5</span>
+                        <span class="tech-item">CSS3</span>
+                        <span class="tech-item">JavaScript</span>
+                        <span class="tech-item">Font Awesome</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Dikembangkan dengan bantuan AI untuk pembelajaran metode numerik</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
